@@ -1,0 +1,190 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+min-height:100vh;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+color:white;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+}
+
+.hero{
+text-align:center;
+color:white;
+margin-top:80px;
+padding:20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+margin:auto;
+}
+
+.features{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:80px;
+padding-bottom:50px;
+}
+
+.card{
+background:white;
+width:300px;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.login-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-box{
+width:400px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-box input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:10px;
+}
+
+.login-box button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#2196f3;
+color:white;
+cursor:pointer;
+}
+
+.dashboard{
+padding:40px;
+text-align:center;
+color:white;
+}
+
+.dashboard h1{
+margin-bottom:40px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-bottom:50px;
+}
+
+.stat-card{
+width:220px;
+background:white;
+color:black;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.stat-card h2{
+font-size:40px;
+color:#2196f3;
+}
+
+.module-title{
+margin-bottom:30px;
+}
+
+.dashboard-cards{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.dashboard-card{
+width:300px;
+background:white;
+color:black;
+padding:25px;
+border-radius:15px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dashboard-card:hover{
+transform:translateY(-10px);
+}
+
+.notes-container{
+max-width:800px;
+margin:50px auto;
+text-align:center;
+color:white;
+}
+
+.notes-container input{
+width:100%;
+padding:15px;
+border:none;
+border-radius:10px;
+margin:20px 0;
+}
+
+.notes-container button{
+background:white;
+color:#2196f3;
+border:none;
+padding:15px 30px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.notes-output{
+margin-top:30px;
+background:white;
+color:black;
+padding:20px;
+border-radius:15px;
+min-height:200px;
+text-align:left;
+}

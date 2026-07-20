@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<div class="logo">🎓 AI Smart Classroom</div>
+
+<div class="menu">
+<a href="index.html">Home</a>
+<a href="login.html">Logout</a>
+</div>
+</nav>
+
+<div class="dashboard">
+
+<h1>Welcome to AI Smart Classroom</h1>
+
+<div class="stats">
+
+<div class="stat-card">
+<h2>👤</h2>
+<p>Logged In User</p>
+</div>
+<div class="stat-card">
+<h2>3</h2>
+<p>AI Modules</p>
+</div>
+
+<div class="stat-card">
+<h2 id="notesCount">0</h2>
+<p>Notes Generated</p>
+</div>
+
+<div class="stat-card">
+<h2 id="quizCount">0</h2>
+<p>Quizzes Generated</p>
+</div>
+
+</div>
+
+<h2 class="module-title">AI Learning Modules</h2>
+
+<div class="dashboard-cards">
+
+<div class="dashboard-card" onclick="location.href='notes.html'">
+<h2>📝 AI Notes Generator</h2>
+<p>Generate detailed notes for any topic.</p>
+</div>
+
+<div class="dashboard-card" onclick="location.href='quiz.html'">
+<h2>📚 AI Quiz Generator</h2>
+<p>Create quizzes instantly.</p>
+</div>
+
+<div class="dashboard-card" onclick="location.href='doubt.html'">
+<h2>❓ AI Doubt Solver</h2>
+<p>Ask doubts and receive answers.</p>
+</div>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById("notesCount").innerHTML =
+localStorage.getItem("notesCount") || 0;
+
+document.getElementById("quizCount").innerHTML =
+localStorage.getItem("quizCount") || 0;
+</script>
+
+</body>
+</html>
